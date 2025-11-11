@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": {
+        "Federated": "arn:aws:iam::506087226606:oidc-provider/oidc.eks.us-east-1.amazonaws.com/id/31802158E46C8A39B38E53BFCDA77D83"
+      },
+      "Action": "sts:AssumeRoleWithWebIdentity",
+      "Condition": {
+        "StringEquals": {
+          "oidc.eks.us-east-1.amazonaws.com/id/31802158E46C8A39B38E53BFCDA77D83:sub": "system:serviceaccount:kube-system:cluster-autoscaler-aws-cluster-autoscaler"
+        }
+      }
+    }
+  ]
+}

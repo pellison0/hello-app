@@ -1,0 +1,13 @@
+awsRegion: us-east-1
+autoDiscovery:
+  clusterName: my-eks-cluster
+  enabled: true
+extraArgs:
+  cloud-provider: aws
+  balance-similar-node-groups: true
+  expander: least-waste
+  skip-nodes-with-local-storage: false
+  skip-nodes-with-system-pods: false
+serviceAccount:
+  create: false
+  name: cluster-autoscaler-aws-cluster-autoscaler
